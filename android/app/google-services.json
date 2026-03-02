@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1074168658962",
+    "project_id": "resellpro-cbcf1",
+    "storage_bucket": "resellpro-cbcf1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1074168658962:android:9ee3747ab3180f8775accb",
+        "android_client_info": {
+          "package_name": "com.example.personel_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdBmX79BCuRGWGgO35GoI5HRLbOg30oDE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
